@@ -7,6 +7,6 @@ Welcome to the Github&TortoiseGit wiki!
 
 *[Git](https://git-scm.com/download/win)
 
-1. 
+1. ![tortoise download](C:/Users/ZJT/Pictures/tortoise%20download.png)
 
 

@@ -6,10 +6,12 @@ Welcome to the Github&TortoiseGit wiki!
 
 ### APP download URL
 
+       TortoiseGit，Git下载地址
+
 *[TortoiseGit_download](https://tortoisegit.org/download)
 
 *[Git](https://git-scm.com/download/win)
 
-1. ![tortoise download](C:/Users/ZJT/Pictures/tortoise%20download.png)
+1. ![tortoise download](file:C:/Users/ZJT/Pictures/tortoise%20download.png)
 
 

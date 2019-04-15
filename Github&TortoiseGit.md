@@ -1,6 +1,6 @@
 Welcome to the Github&TortoiseGit wiki!
 
-## TortoiseGit
+## **TortoiseGit**
 
        TortoiseGit简介，安装方法，关联GitHub。
 
@@ -21,6 +21,9 @@ Welcome to the Github&TortoiseGit wiki!
 *[TortoiseGit_download](https://tortoisegit.org/download)
 
 *[Git](https://git-scm.com/download/win)
+
+### Install TortoiseGit & Git
+
 
 
 

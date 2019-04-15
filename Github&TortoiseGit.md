@@ -12,6 +12,6 @@ Welcome to the Github&TortoiseGit wiki!
 
 *[Git](https://git-scm.com/download/win)
 
-![Tortoise download addr](file:///C:/Users/ZJT/Pictures/tortoise%20download.png))
+![Tortoise download addr](file:///C:/Users/ZJT/Pictures/tortoise%20download.png)
 
 

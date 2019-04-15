@@ -4,13 +4,13 @@ Welcome to the Github&TortoiseGit wiki!
 
        TortoiseGit简介，安装方法，关联GitHub。
 
-#### APP download URL
+### Relative software download URL
 
        TortoiseGit，Git下载地址
 
-*[TortoiseGit_download](https://tortoisegit.org/download)
+       *[TortoiseGit_download](https://tortoisegit.org/download)
 
-*[Git](https://git-scm.com/download/win)
+       *[Git](https://git-scm.com/download/win)
 
 
 

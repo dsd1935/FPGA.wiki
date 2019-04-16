@@ -31,7 +31,7 @@ Welcome to the Github&TortoiseGit wiki!
 
 ![tortoise_install2](https://github.com/matthewying/picture/blob/master/torroise_install2.PNG)
 
-![tortoise_install3](https://github.com/matthewying/picture/blob/master/torroise_install3.png)
+![tortoise_install3](https://github.com/matthewying/picture/blob/master/tortoise_install3.png)
 
 ![tortoise_install4](https://github.com/matthewying/picture/blob/master/torroise_install4.png)
 

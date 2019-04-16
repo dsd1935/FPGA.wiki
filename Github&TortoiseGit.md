@@ -23,8 +23,33 @@ Welcome to the Github&TortoiseGit wiki!
 *[Git](https://git-scm.com/download/win)
 
 ### Install TortoiseGit & Git
+ 
+      安装Git
+
+![Git1](https://github.com/matthewying/picture/blob/master/GIT1.PNG)
+
+![Git2](https://github.com/matthewying/picture/blob/master/GIT2.PNG)
+
+![Git3](https://github.com/matthewying/picture/blob/master/GIT3.PNG)
+
+![Git4](https://github.com/matthewying/picture/blob/master/GIT4.PNG)
+
+![Git5](https://github.com/matthewying/picture/blob/master/GIT5.PNG)
+
+![Git6](https://github.com/matthewying/picture/blob/master/GIT6.PNG)
+
+![Git7](https://github.com/matthewying/picture/blob/master/GIT7.PNG)
+
+![Git8](https://github.com/matthewying/picture/blob/master/GIT8.PNG)
+
+![Git9](https://github.com/matthewying/picture/blob/master/GIT9.PNG)
+
+![Git10](https://github.com/matthewying/picture/blob/master/GIT10.PNG)
+
+![Git11](https://github.com/matthewying/picture/blob/master/GIT11.PNG)
 
     在TortoiseGit主页上下载安装包和语言包。
+
 ![Tortoise download choose](https://github.com/matthewying/picture/blob/master/tortoise%20download.png)
 
 ![tortoise_install1](https://github.com/matthewying/picture/blob/master/tortoise_install1.png)
@@ -45,6 +70,21 @@ Welcome to the Github&TortoiseGit wiki!
 
 ![tortoise_install9](https://github.com/matthewying/picture/blob/master/tortoise_install9tempsnip.png)
 
+![tortoise_install10](https://github.com/matthewying/picture/blob/master/torroise_install10.png)
 
+      TortoiseGit设置
 
+![tortoiseGitset](https://github.com/matthewying/picture/blob/master/tortoiseGit_set1.png)
+
+![tortoiseGitsetvariable](https://github.com/matthewying/picture/blob/master/set.PNG)
+
+      Github设置
+
+![Github_set](https://github.com/matthewying/picture/blob/master/github_set.png)
+
+![Github_set1](https://github.com/matthewying/picture/blob/master/github_set1.png)
+
+![Github_set2](https://github.com/matthewying/picture/blob/master/github_set2.png)
+
+![Github_set3](https://github.com/matthewying/picture/blob/master/github_set3.png)
 

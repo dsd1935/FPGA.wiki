@@ -27,7 +27,7 @@ Welcome to the Github&TortoiseGit wiki!
     在TortoiseGit主页上下载安装包和语言包。
 ![Tortoise download choose](https://github.com/matthewying/picture/blob/master/tortoise%20download.png)
 
-[tortoise_install1](tortoise_install1.png)
+![tortoise_install1](https://github.com/matthewying/picture/blob/master/tortoise_install1.png)
 
 
 

@@ -29,7 +29,21 @@ Welcome to the Github&TortoiseGit wiki!
 
 ![tortoise_install1](https://github.com/matthewying/picture/blob/master/tortoise_install1.png)
 
+![tortoise_install2](https://github.com/matthewying/picture/blob/master/torroise_install2.PNG)
 
+![tortoise_install3](https://github.com/matthewying/picture/blob/master/torroise_install3.png)
+
+![tortoise_install4](https://github.com/matthewying/picture/blob/master/torroise_install4.png)
+
+![tortoise_install5](https://github.com/matthewying/picture/blob/master/torroise_install5.png)
+
+![tortoise_install6](https://github.com/matthewying/picture/blob/master/torroise_install6.png)
+
+![tortoise_install7](https://github.com/matthewying/picture/blob/master/torroise_install7.png)
+
+![tortoise_install8](https://github.com/matthewying/picture/blob/master/torroise_install8.png)
+
+![tortoise_install9](https://github.com/matthewying/picture/blob/master/tortoise_install9tempsnip.png)
 
 
 
